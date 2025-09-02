@@ -1,0 +1,5 @@
+body { font-family: Inter, Arial, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+input, select, button, textarea { padding: 0.5rem; border-radius: 6px; border: 1px solid #cbd5e1; }
+button { cursor: pointer; background: #111827; color: #fff; border: none; padding: 0.5rem 0.75rem; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+table th { text-align: left; background: #e6eef7; }
